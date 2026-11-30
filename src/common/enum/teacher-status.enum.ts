@@ -1,0 +1,6 @@
+export enum TEACHERSTATUS{
+    ACTIVE = 'ACTIVE',
+    TRANSFERED = 'TRANSFERED',
+    SACKED = 'SACKED',
+    RESIGNED = 'RESIGNED'
+}

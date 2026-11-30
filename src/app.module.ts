@@ -15,6 +15,7 @@ import { UsersModule } from './users/users.module';
 import { AuthModule } from './auth/auth.module';
 import { EnrolmentsModule } from './enrolments/enrolments.module';
 import { TeacherAssignmentsModule } from './teacher-assignments/teacher-assignments.module';
+import { AcademicSessionsModule } from './academic-sessions/academic-sessions.module';
 
 @Module({
   imports: [StudentsModule, TeachersModule, AdminModule, ClassesModule, ParentsModule, ScoresModule, ResultModule,
@@ -37,7 +38,9 @@ import { TeacherAssignmentsModule } from './teacher-assignments/teacher-assignme
 
     EnrolmentsModule,
 
-    TeacherAssignmentsModule
+    TeacherAssignmentsModule,
+
+    AcademicSessionsModule
   ],
 
 
