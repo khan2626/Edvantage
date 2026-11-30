@@ -9,15 +9,6 @@ export type UserDocument = HydratedDocument<User>
 @Schema({timestamps: true})
 export class User{
 
-    @Prop({ required: true, trim: true })
-    firstName: string
-
-    @Prop({ required: true, trim: true })
-    lastName: string
-
-    @Prop({ trim: true })
-    otherNames?: string
-
     @Prop({unique: true, sparse: true, lowercase: true, trim: true})
     email?: string
 

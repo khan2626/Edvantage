@@ -13,6 +13,8 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { MongooseModule } from '@nestjs/mongoose';
 import { UsersModule } from './users/users.module';
 import { AuthModule } from './auth/auth.module';
+import { EnrolmentsModule } from './enrolments/enrolments.module';
+import { TeacherAssignmentsModule } from './teacher-assignments/teacher-assignments.module';
 
 @Module({
   imports: [StudentsModule, TeachersModule, AdminModule, ClassesModule, ParentsModule, ScoresModule, ResultModule,
@@ -31,7 +33,11 @@ import { AuthModule } from './auth/auth.module';
 
     UsersModule,
 
-    AuthModule
+    AuthModule,
+
+    EnrolmentsModule,
+
+    TeacherAssignmentsModule
   ],
 
 
