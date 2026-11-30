@@ -11,6 +11,8 @@ import { ResultModule } from './result/result.module';
 
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { MongooseModule } from '@nestjs/mongoose';
+import { UsersModule } from './users/users.module';
+import { AuthModule } from './auth/auth.module';
 
 @Module({
   imports: [StudentsModule, TeachersModule, AdminModule, ClassesModule, ParentsModule, ScoresModule, ResultModule,
@@ -25,7 +27,11 @@ import { MongooseModule } from '@nestjs/mongoose';
       useFactory: async (configservice:ConfigService)=>({
         uri: configservice.get<string>('MONGODB_URI')
       })
-    })
+    }),
+
+    UsersModule,
+
+    AuthModule
   ],
 
 
